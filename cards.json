@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "According to Marr, what three elements are needed to understand an information-processing task?",
+    "answer": "(1) How the information is represented \n(2) how a computation derives the representation from the input \n(3) what physical machine can carry out that computation quickly and reliably."
+  },
+  {
+    "id": 2,
+    "question": "In Marr's three-layer framework, what does the 'Computational Theory' layer specify?",
+    "answer": "The 'why' (the desired state plus constraints on the task and system) and the 'what' — the mapping between input and output, defined as a set of axioms, rules, and properties constrained by those why-elements."
+  },
+  {
+    "id": 3,
+    "question": "In Marr's second layer, what is the difference between 'Representation' and 'Algorithm'?",
+    "answer": "-Representation (declarative) is the scheme for input/output that determines what is made explicit versus left as background. \n-Algorithm (imperative) is the procedure that derives the output representation from the input."
+  },
+  {
+    "id": 4,
+    "question": "What is an 'Array', as defined in Marr's framework?",
+    "answer": "A mapping between a position (an index or coordinate label) and a value (an element from a bounded set) that assigns exactly one value to each position — a special case of a function with a discrete domain."
+  },
+  {
+    "id": 5,
+    "question": "According to Marr, what is the purpose of vision?",
+    "answer": "To build a description of the shapes and spatial layout of things from images alone, without needing to rely on other kinds of world knowledge."
+  },
+  {
+    "id": 6,
+    "question": "What are the three representations that vision's information-processing task passes through, per Marr's core theory?",
+    "answer": "(1) Primal Sketch — makes explicit 2D geometry and intensity changes \n(2) 2½D Sketch — makes explicit visible surface properties (orientation, distance) in a viewer-centered perspective \n(3) 3D model representation — makes explicit objective shape and space parameters in an object-centered perspective."
+  },
+  {
+    "id": 7,
+    "question": "What is 'Reflectance', as defined in the World layer?",
+    "answer": "A surface property: the fraction of incident light a point sends back. It is intrinsic to the surface and independent of how much light actually falls on it."
+  },
+  {
+    "id": 8,
+    "question": "What is a 'Token' in the Representation layer?",
+    "answer": "A symbolic element (carrying numeric attributes) associated with a subset of image points (x,y), summarizing those points' intensities and intensity changes into a meaningful element recognized by the representation scheme."
+  },
+  {
+    "id": 9,
+    "question": "What is the relationship between 'Primitives' and 'Tokens'?",
+    "answer": "The same relationship as Class and Object: a token is a specific instance of a primitive, with specific values given to each of the primitive's attributes."
+  },
+  {
+    "id": 10,
+    "question": "Per Assumption 6, what does a discontinuity in the velocity field along a line signal?",
+    "answer": "Either an object boundary or a failure of the rigidity assumption."
+  }
+]

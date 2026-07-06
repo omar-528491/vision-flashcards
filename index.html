@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vision Flash Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <div id="progress"></div>
+
+    <div id="card">
+      <p id="card-label"></p>
+      <p id="card-text"></p>
+    </div>
+
+    <div id="controls">
+      <button id="show-answer-btn">Show Answer</button>
+
+      <div id="mark-buttons" class="hidden">
+        <button id="remembered-btn">Remembered</button>
+        <button id="forgot-btn">Forgot</button>
+      </div>
+
+      <button id="next-btn" class="hidden">Next Card</button>
+    </div>
+
+    <div id="results" class="hidden">
+      <h2>Session complete</h2>
+      <p>Remembered: <span id="remembered-count">0</span></p>
+      <p>Forgot: <span id="forgot-count">0</span></p>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
