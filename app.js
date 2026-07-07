@@ -78,6 +78,16 @@ function render() {
   nextBtn.classList.add("hidden");
 }
 
+
+function shuffle(array) {
+  const result = [...array];
+  for (let i  = result.length -1 ; i > 0 ; i--) {
+    const j = Math.floor(Math.random()* (i + 1));
+    [result[i], result [j]] = [result[j], result[i]];
+  }
+  return result;
+}
+
 cardEl.addEventListener("click", () => {
   const hasTextSelected = window.getSelection().toString().length >0; 
   if (hasTextSelected) return;
@@ -91,7 +101,7 @@ nextBtn.addEventListener("click", goToNextCard);
 fetch("cards.json")
   .then((response) => response.json())
   .then((cards) => {
-    state.cards = cards;
+    state.cards = shuffle(cards);
     render();
   });
  
