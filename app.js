@@ -2,6 +2,7 @@ const state = {
   cards: [],
   currentIndex: 0,
   showingAnswer: false,
+  marked: false,
   rememberedCount: 0,
   forgotCount: 0,
 };
@@ -35,6 +36,7 @@ function markCard(remembered) {
   } else {
     state.forgotCount += 1;
   }
+  state.marked = true;
   showAnswerBtn.classList.add("hidden");
   markButtonsEl.classList.add("hidden");
   nextBtn.classList.remove("hidden");
@@ -44,6 +46,7 @@ function goToNextCard() {
   if (state.currentIndex < state.cards.length - 1) {
     state.currentIndex += 1;
     state.showingAnswer = false;
+    state.marked = false
     render();
   } else {
     showResults();
@@ -97,6 +100,21 @@ showAnswerBtn.addEventListener("click", revealAnswer);
 rememberedBtn.addEventListener("click", () => markCard(true));
 forgotBtn.addEventListener("click", () => markCard(false));
 nextBtn.addEventListener("click", goToNextCard);
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === " "){
+    e.preventDefault();
+    if (!state.showingAnswer) {
+      revealAnswer();
+    } else if (state.marked) {
+      goToNextCard();
+    }
+  } else if (e.key.toLowerCase() === "r" && state.showingAnswer && !state.marked) {
+    markCard(true);
+  } else if (e.key.toLocaleLowerCase() === "f" && state.showingAnswer && !state.marked){
+    markCard(false)
+    }
+});
 
 fetch("cards.json")
   .then((response) => response.json())
